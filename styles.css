@@ -1,0 +1,25 @@
+body {
+  background-color: rgb(32, 31, 31);
+}
+
+#chat-screen {
+  /* */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.chat-bar {
+  display: flex;
+  align-items: center;
+}
+
+#message-box {
+  margin-right: 20px;
+  outline: none;
+  background-color: transparent;
+  border-radius: 30px;
+  border: 2px solid rgb(77, 226, 77);
+  padding: 10px;
+}
