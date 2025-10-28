@@ -1,25 +1,125 @@
+@import url("https://fonts.googleapis.com/css2?family=Cascadia+Code:ital,wght@0,200..700;1,200..700&display=swap");
+
 body {
   background-color: rgb(32, 31, 31);
+  font-family: "Cascadia Code", sans-serif;
 }
 
-#chat-screen {
-  /* */
+h1 {
+  color: white;
+  text-align: center;
+}
+
+input,
+button {
+  font-family: inherit;
+}
+
+/* J O I N   S C R E E N -------------------------------------------*/
+#join-screen {
   display: flex;
+  flex-direction: column;
   justify-content: center;
   align-items: center;
   height: 100vh;
 }
 
-.chat-bar {
+#join-screen-title {
+  display: flex;
+  flex-direction: row;
+}
+
+#title-dot {
+  color: rgb(77, 226, 77);
+}
+
+#username-input {
+  width: 300px;
+  height: 40px;
+  font-size: 20px;
+  color: white;
+  outline: none;
+  background-color: transparent;
+  border-radius: 30px;
+  border: 2px solid rgb(77, 226, 77);
+  padding: 10px;
+  padding-left: 20px;
+}
+
+#join-button {
+  font-size: 16px;
+  margin-top: 20px;
+  color: white;
+  background-color: transparent;
+  border: white;
+  padding: 10px;
+  border-radius: 10px;
+  transition: transform 0.8s ease;
+}
+
+#join-button:hover {
+  transform: scale(1.1);
+  color: rgb(77, 226, 77);
+  cursor: pointer;
+}
+
+/*C H A T   S C R E E N --------------------------------------------*/
+#chat-screen {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+#chat-bar {
   display: flex;
   align-items: center;
 }
 
 #message-box {
+  width: 300px;
+  height: 40px;
+  font-size: 20px;
+  color: white;
   margin-right: 20px;
   outline: none;
   background-color: transparent;
   border-radius: 30px;
   border: 2px solid rgb(77, 226, 77);
   padding: 10px;
+  padding-left: 20px;
+}
+
+#send-button {
+  background-color: transparent;
+  color: rgb(77, 226, 77);
+  outline: 0;
+  border-color: transparent;
+  font-size: 28px;
+  cursor: pointer;
+  transition: all 0.4s ease;
+}
+
+#send-button:hover {
+  transform: scale(1.2);
+}
+
+#message-feed {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding-bottom: 10px;
+  height: 600px;
+  font-size: 16px;
+  overflow-y: auto;
+  width: 90%;
+}
+
+.message-handle {
+  color: rgb(198, 177, 17);
+}
+
+.message-body {
+  color: white;
 }
